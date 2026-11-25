@@ -8,7 +8,7 @@ import os
 from langchain_openai import ChatOpenAI
 
 llm = ChatOpenAI(
-    model="mco-6",  # Claude Opus 4.8;换 mog-6=GPT-5.5 / mgg-8=Gemini 3.1 Pro / deepseek-v3.2
+    model="mco-6",  # Claude Opus 4.8;换 mog-6=GPT-5.5 / mgg-8=Gemini 3.1 Pro / qwen3.5-397b-a17b
     base_url="https://cocodot.co/api/ai/v1",
     api_key=os.environ["COCODOT_API_KEY"],
 )

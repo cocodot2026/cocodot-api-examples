@@ -14,7 +14,7 @@ client = OpenAI(
 )
 
 resp = client.chat.completions.create(
-    # mco-6 = Claude Opus 4.8;换成 mog-6=GPT-5.5 / mgg-8=Gemini 3.1 Pro / deepseek-v3.2=DeepSeek
+    # mco-6 = Claude Opus 4.8;换成 mog-6=GPT-5.5 / mgg-8=Gemini 3.1 Pro / qwen3.5-397b-a17b=Qwen3.5 397B-A17B
     model="mco-6",
     messages=[{"role": "user", "content": "用一句话解释什么是向量数据库"}],
 )

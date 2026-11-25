@@ -21,7 +21,7 @@ PROMPTS = [
 
 async def one(prompt: str) -> str:
     r = await client.chat.completions.create(
-        model="deepseek-v3.2",  # 批量任务用便宜的国产模型省成本
+        model="qwen3.5-397b-a17b",  # 批量任务用单价低的非推理型号省成本(推理模型会先烧思考 token)
         messages=[{"role": "user", "content": prompt}],
     )
     return r.choices[0].message.content
