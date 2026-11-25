@@ -14,4 +14,4 @@ python chat.py
 | `chatbot.py` | 命令行多轮聊天机器人 |
 | `batch_async.py` | 并发批量调用 |
 
-`base_url` 固定为 `https://cocodot.co/api/ai/v1`。在 [cocodot.co](https://cocodot.co) 注册 → 首次充值(支付宝 / 微信支付(人民币)、USDT / USDC)并完成实名认证 → 控制台建 Key(`cocodot-` 开头)。模型代号见 [仓库主页](../README.md#模型调用代号)。
+`base_url` 固定为 `https://cocodot.co/api/ai/v1`。在 [cocodot.co](https://cocodot.co) 注册 → 首次充值(支付宝 / 微信支付、USDT / USDC)并完成实名认证 → 控制台建 Key(`cocodot-` 开头)。模型代号见 [仓库主页](../README.md#模型调用代号)。

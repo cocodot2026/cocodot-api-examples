@@ -1,6 +1,6 @@
 # cocodot AI API 示例 · 用 OpenAI SDK 在国内调 Claude / GPT / Gemini
 
-> 在中国大陆,用你熟悉的 **OpenAI SDK**、改两个参数,就能调用 **Claude、GPT、Gemini** 以及 **Qwen、GLM、Kimi、DeepSeek** 等国产模型 —— 支付宝 / 微信支付(人民币)、USDT / USDC 充值,不用海外信用卡。
+> 在中国大陆,用你熟悉的 **OpenAI SDK**、改两个参数,就能调用 **Claude、GPT、Gemini** 以及 **Qwen、GLM、Kimi、DeepSeek** 等国产模型 —— 支付宝 / 微信支付、USDT / USDC 充值,不用海外信用卡。
 >
 > 本仓库是 [cocodot](https://cocodot.co?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples) AI API 中转的**极简示例**(Python + Node.js),复制即可跑。
 
@@ -16,12 +16,12 @@
 2. **网络** —— 官方端点在海外,国内直连高延迟、易超时;
 3. **风控** —— 非常规手段调用容易触发封号。
 
-cocodot 提供一个 **OpenAI 兼容**的接入:支付宝 / 微信支付(人民币)、USDT / USDC 充值,一个 Key 调多家模型,把 `base_url` 一换就能用,现有 OpenAI 代码几乎不动。
+cocodot 提供一个 **OpenAI 兼容**的接入:支付宝 / 微信支付、USDT / USDC 充值,一个 Key 调多家模型,把 `base_url` 一换就能用,现有 OpenAI 代码几乎不动。
 
 ## 几分钟上手
 
 1. 注册 [cocodot.co](https://cocodot.co?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples)。验证邮箱领 $0.5 体验额度,首次充值后即可使用。
-2. **完成首次充值**(支付宝 / 微信支付(人民币)、USDT / USDC,按 token 计费),并在控制台「实名认证」页填真实姓名(约 1 分钟、免费)—— 这两步做完才能调用 API
+2. **完成首次充值**(支付宝 / 微信支付、USDT / USDC,按 token 计费),并在控制台「实名认证」页填真实姓名(约 1 分钟、免费)—— 这两步做完才能调用 API
 3. 在控制台 → AI 页创建一个 **API Key**(以 `cocodot-` 开头;OpenAI 官方 `sk-` 开头的 Key 在这里会返回 401)
 4. 把这两个参数填进任意 OpenAI SDK 代码:
    - `base_url` = `https://cocodot.co/api/ai/v1`
@@ -90,7 +90,7 @@ node chat.mjs
 
 ## 常见问题
 
-**用什么付费?** 支付宝 / 微信支付(人民币)、USDT / USDC 充值,不用海外信用卡;按 token 计费,无订阅。验证邮箱领 $0.5 体验额度,首次充值后即可使用。
+**用什么付费?** 支付宝 / 微信支付、USDT / USDC 充值,不用海外信用卡;按 token 计费,无订阅。验证邮箱领 $0.5 体验额度,首次充值后即可使用。
 
 **和官方 OpenAI / Claude 用法一样吗?** 基本一样 —— OpenAI 兼容,改 `base_url` + `api_key` 即可,现有代码几乎不动;支持哪些参数见 [API 文档](https://cocodot.co/docs?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples)。
 
@@ -111,7 +111,7 @@ node chat.mjs
 
 ## English
 
-Minimal examples for calling **Claude / GPT / Gemini, plus Chinese models such as Qwen / GLM / Kimi / DeepSeek, via the OpenAI SDK from mainland China**, using [cocodot](https://cocodot.co?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples)'s OpenAI-compatible API — top up with Alipay / WeChat Pay (RMB) or USDT / USDC, no overseas credit card needed.
+Minimal examples for calling **Claude / GPT / Gemini, plus Chinese models such as Qwen / GLM / Kimi / DeepSeek, via the OpenAI SDK from mainland China**, using [cocodot](https://cocodot.co?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples)'s OpenAI-compatible API — top up with Alipay / WeChat Pay or USDT / USDC, no overseas credit card needed.
 
 Set `base_url` to `https://cocodot.co/api/ai/v1`, use your cocodot API key (it starts with `cocodot-`; `sk-` keys get 401), and pick a model code (`mco-6` = Claude Opus 4.8, `mch-1` = Claude Haiku 4.5, `mog-6` = GPT-5.5, `mgg-8` = Gemini 3.1 Pro, `qwen3.5-397b-a17b` = Qwen3.5 397B-A17B) or the official model name (e.g. `claude-opus-4-8`, `gpt-5.5`). Everything else is standard OpenAI SDK — supported parameters are listed in the [API docs](https://cocodot.co/docs?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples). Current models and per-model prices: [pricing page](https://cocodot.co/pricing?utm_source=github&utm_medium=readme&utm_campaign=cocodot-api-examples#models).
 

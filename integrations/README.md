@@ -2,7 +2,7 @@
 
 cocodot 是 **OpenAI 兼容**接口,所以几乎所有支持"自定义 OpenAI 端点"的框架/工具都能接 —— 通常只改 `base_url`(或 `baseURL`)+ `api_key` 两个值。
 
-接入地址:`https://cocodot.co/api/ai/v1` · 在 [cocodot.co](https://cocodot.co) 注册 → 首次充值(支付宝 / 微信支付(人民币)、USDT / USDC)并完成实名认证 → 控制台建 Key(`cocodot-` 开头)。`model` 填代号(如 `mco-6`)或官方名(如 `claude-opus-4-8`)都行。
+接入地址:`https://cocodot.co/api/ai/v1` · 在 [cocodot.co](https://cocodot.co) 注册 → 首次充值(支付宝 / 微信支付、USDT / USDC)并完成实名认证 → 控制台建 Key(`cocodot-` 开头)。`model` 填代号(如 `mco-6`)或官方名(如 `claude-opus-4-8`)都行。
 
 ## LangChain
 - Python:`langchain_python.py`(`pip install langchain-openai`)
